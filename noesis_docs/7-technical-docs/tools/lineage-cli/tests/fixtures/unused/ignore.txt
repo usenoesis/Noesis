@@ -1,4 +1,0 @@
-# generated staging tables
-[dbo].[stage_*]
-
-dbo.usp_load
